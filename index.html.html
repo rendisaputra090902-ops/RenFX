@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RenFX SOLUSINYA</title>
+<meta name="theme-color" content="#14233a">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAFOElEQVR4nLWWW2xUVRSG19r7XOfMtDNTiw3QIEWgoMYipqY1YqpGY2KixnghEsUEFQxETTThwTcSjTHGJoYYLw8+eIlijBgVhURoBCRKKkmBEopQrrZ0SoeZOTPnttfyYUrpTKdSEtlP6yT7rG/tf132xusWdMK1XOKaev8/AAiAZQOvAQCRvFBLOckVi1XeA1GDcZUArIxUkTA0Pe3os+pkwgLmGn9cRZIRWBEoRkMCAxMLS2t563FzTooiJS393Ie7Mt/1agmL6TJpxidAZEXm3IZ4WzOHCqUAZmHoxuykdExp6VpDXG9MAHFVMqYFVMvJEGYKqEstHQ9GcuMxMnMQURSRIvJDVjTVjzad94gZASQiIzCxMGTTs3faC2YJx9RSsezOI9EFl4lRChkzgX3pmDMFIIBiThp6SFSMlBSCw8iYm25+9QEmpihqeOhWfzCTO59jLzy+cYu9sMluaby4+6h/Niscc3ICagM0xFykVs1tPJYv9gyPxSUSADCHYy4gMjMoHvci0D38j3J9YenZ3QNGYwIlVtVSNQABfCK/FBQjVQgi1wtsXSIASJQJixWxIpmwUJPAAADSMYShkRdo9TYKrAq/GiAASopuSsXXtLe2JuyC4kdbmroPDeYEqoue23dGS8dRgH9yNBzJoyaYGaUIhnPBUE4Y2lTvUNUHGuKIH65vbe6+pw1cD6QEhI6te/vGCo4UYcGLL59vzklmtvZqCRsQoIbDKYJPlShiIC9QoZKKIsTxwpYCNQHMwIxCoBQ1a+YKAAYQiPkwUgAskIUoRpEXKURkYmHq3mDGP3NBxAymGXmHmqPCEJg29Kdamk673s6hsWwQwoQYzOXan87d1GlULZEicCM+l80fSycHcsWjo269ZRAzlCVHBEBQlz6nLE1W0ysAxFBnY2OdiMg+wVl2eNk8a/rTV8YOIAVmcpT3ePLYvgxABKWgLoaLZstQMTEhokQ5g0oBAGAGXWIQcbbIUruslTZ5h6HB6QwdPx8KREAkUjRNMqUQiAgARAwIzAwAiKgLNrSKTFRWEYOhYVQqlryAmR3HTsQsRERERYRQNoGICwW35AfMFIvFVKRiMRsBCq5rxOP0H6MCEYMw7LqrY+nShVLKXT37DvYPKCLf9+NxR0XKDwJSZNlW190dS1oXWra574+/6uLOn719pOj+e1ds29EjhJgWIBBLnr/u+ZX9R44f6Ov/6P1Njz294YZ5c5Yvu/nLb36cfX3jjQvmtdzQ/MEnn7+w+oljf5/a39s3NDRy+4O3dN5xGxH7QfD1tz+l0/VqUg9WNxoium5JqSiK1ODJs0sWt7yy/rkTJ0698fq6MIoQMWbba1Y/efbcsNSkYRp1ifibm7r37tkas622zodnNaZVZYdXHAcBmNkwjbjjbHhx1W+/789ezCXrEj//uveX7T2mqW/b3rNj555kql5KmYg76VR9GKr2juXZbG54JNO1or1QcKskqvgonyCfdz/76vtHVr50X1dnEISH+gfa25aWgmA0M2aahmHo+ULBLZa+2PLDu29vPtB3eONra7s3f/rOex+/vPYZTZNcmeTqUcHMTiymiFzXTSXrSyVPN4zWRfMPHj4qhVSkAFAIFCiIKQhDXUrbtkcvjAFAQzrlFothGOGke7/GLFJKIQpNE2EYCSGYuVTyYzGLmRGRGcojRyAiIjMrpXRdB4AwDKWUWPmqqHVlahozE3HZEEIkEg4RCYHMgAgIOH53lptL18v2hHEFwMQmHo+WeSLsS6ma3KxV+6vWNX9d/wtQlMWWqX2VVgAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RenFX">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<meta name="claude:search" content="RenFX SOLUSINYA adalah kalkulator trading untuk menghitung ukuran lot dari saldo, persen risiko, harga masuk dan stop loss, atau risiko dari lot yang akan dibuka, lengkap dengan rasio risiko banding hasil dan gambar jarak SL dan TP. Ada juga tab Fibonacci retracement dan extension, serta tab Pivot untuk level support dan resistance, dan tab Rencana berisi daftar periksa strategi, batas disiplin, kumpulan rumus, dan tab Belajar tentang dasar forex. Pilihan pasangan mata uang utama, emas, dan Bitcoin. Ada grafik level. Cocok untuk MetaTrader 5, tampilan ringkas untuk ponsel.">
+<style>
+:root{--bg:#e9efee;--grid:rgba(20,35,58,.07);--card:#fbfdfc;--ink:#14233a;--mute:#566778;--line:#c9d5d3;--win:#0b7f63;--loss:#c23a3a;--amber:#b87a0a;--winbg:rgba(11,127,99,.15);--lossbg:rgba(194,58,58,.15);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1b24;--grid:rgba(230,240,245,.06);--card:#16262f;--ink:#e6eef2;--mute:#97aab7;--line:#294450;--win:#3fd1a6;--loss:#ff7a7a;--amber:#e9b34a;--winbg:rgba(63,209,166,.17);--lossbg:rgba(255,122,122,.17)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1b24;--grid:rgba(230,240,245,.06);--card:#16262f;--ink:#e6eef2;--mute:#97aab7;--line:#294450;--win:#3fd1a6;--loss:#ff7a7a;--amber:#e9b34a;--winbg:rgba(63,209,166,.17);--lossbg:rgba(255,122,122,.17)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;line-height:1.45}
+.wrap{max-width:520px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:23px;margin:4px 0 14px;letter-spacing:-.01em}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.tabs button{border:0;background:none;color:var(--mute);font:inherit;font-size:14px;font-weight:600;padding:10px 4px;flex:1 0 28%;border-radius:9px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:12px}
+input,select{display:block;width:100%;margin-top:5px;padding:11px 12px;font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;font-variant-numeric:tabular-nums}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
+.seg button{padding:10px;font:inherit;font-weight:700;color:var(--mute);background:var(--bg);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.seg button[aria-pressed="true"].buy,.seg button[aria-pressed="true"].up{background:var(--winbg);border-color:var(--win);color:var(--win)}
+.seg button[aria-pressed="true"].sell,.seg button[aria-pressed="true"].down{background:var(--lossbg);border-color:var(--loss);color:var(--loss)}
+.hint{font-size:12.5px;color:var(--mute);margin:0}
+.big{font-size:46px;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.big small{font-size:16px;font-weight:600;color:var(--mute);letter-spacing:0;margin-left:6px}
+.res{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.res span:first-child{color:var(--mute)}
+.res b{text-align:right}
+.msg{font-size:14px;margin:0;padding:10px 12px;border-radius:8px;background:var(--lossbg);color:var(--loss);font-weight:600}
+.warn{background:rgba(184,122,10,.16);color:var(--amber)}
+svg{display:block;width:100%;height:auto;margin:12px 0 4px}
+.fr{display:flex;justify-content:space-between;padding:10px 12px;border-left:4px solid var(--line);font-variant-numeric:tabular-nums}
+.fr.r{border-left-color:var(--loss)}.fr.s{border-left-color:var(--win)}
+.fr.key{border-left-color:var(--amber);background:rgba(184,122,10,.1);font-weight:700}
+.fr+.fr{margin-top:4px}
+h2{font-size:14px;margin:14px 0 8px;color:var(--mute)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 0;margin:0;border-top:1px solid var(--line);font-size:15px;color:var(--ink)}
+.chk input{width:22px;height:22px;margin:1px 0 0;padding:0;flex:none}
+.frm{font-size:13.5px;margin:4px 0 0;padding:8px 10px;background:var(--bg);border-radius:8px;overflow-x:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:600;padding:4px 0}
+.txt{font-size:15px;margin:6px 0 10px}
+details{border-top:1px solid var(--line);padding:4px 0}
+.tvbox{height:540px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+[hidden]{display:none!important}
+.foot{font-size:12px;color:var(--mute);text-align:center;margin-top:6px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>RenFX SOLUSINYA</h1>
+<div class="tabs" role="tablist">
+  <button role="tab" id="t1" aria-selected="true">Ukuran lot</button>
+  <button role="tab" id="t2" aria-selected="false">Fibonacci</button>
+  <button role="tab" id="t3" aria-selected="false">Pivot</button>
+  <button role="tab" id="t4" aria-selected="false">Rencana</button>
+  <button role="tab" id="t5" aria-selected="false">Belajar</button>
+  <button role="tab" id="t6" aria-selected="false">Grafik</button>
+</div>
+
+<section id="p1">
+  <div class="card">
+    <label>Instrumen
+      <select id="inst">
+        <option value="EURUSD">EURUSD</option>
+        <option value="GBPUSD">GBPUSD</option>
+        <option value="AUDUSD">AUDUSD</option>
+        <option value="NZDUSD">NZDUSD</option>
+        <option value="USDJPY">USDJPY</option>
+        <option value="USDCHF">USDCHF</option>
+        <option value="USDCAD">USDCAD</option>
+        <option value="XAUUSD">XAUUSD (emas)</option>
+        <option value="BTCUSDM">BTCUSDm (Bitcoin)</option>
+        <option value="LAIN">Lainnya (kuotasi USD)</option>
+      </select>
+    </label>
+    <div class="seg" id="dir"><button type="button" class="buy" aria-pressed="true" data-v="buy">Beli</button><button type="button" class="sell" aria-pressed="false" data-v="sell">Jual</button></div>
+    <div class="row">
+      <label>Saldo akun (USD)<input id="bal" inputmode="decimal" value="1000"></label>
+      <label>Risiko per trade (%)<input id="rk" inputmode="decimal" value="1"></label>
+    </div>
+    <div class="row">
+      <label>Harga masuk<input id="ent" inputmode="decimal"></label>
+      <label>Stop loss<input id="sl" inputmode="decimal"></label>
+    </div>
+    <div class="row">
+      <label>Take profit (opsional)<input id="tp" inputmode="decimal"></label>
+      <label>Ukuran lot (open posisi)<input id="lotin" inputmode="decimal" value="0,01"></label>
+    </div>
+    <details style="margin-bottom:12px"><summary class="hint">Ukuran kontrak per 1 lot</summary><label style="margin-top:8px"><input id="ctr" inputmode="decimal" aria-label="Ukuran kontrak per 1 lot"></label></details>
+    <p class="hint">Kosongkan ukuran lot untuk memakai lot sesuai risiko. Harga di kolom adalah contoh, ganti dengan harga Anda. Cek ukuran kontrak di MT5: klik kanan simbol, pilih Spesifikasi. Jika saldo Anda dalam sen (USC), bagi 100 dulu agar jadi USD.</p>
+  </div>
+  <p class="msg" id="lotMsg" role="status" hidden></p>
+  <div class="card" id="lotOut">
+    <div class="big" id="lot"></div>
+    <svg id="lad" viewBox="0 0 320 100" role="img" aria-label="Jarak stop loss dan take profit dari harga masuk"></svg>
+    <div id="lotRows"></div>
+  </div>
+</section>
+
+<section id="p2" hidden>
+  <div class="card">
+    <div class="seg" id="tren"><button type="button" class="up" aria-pressed="true" data-v="up">Tren naik</button><button type="button" class="down" aria-pressed="false" data-v="down">Tren turun</button></div>
+    <div class="row">
+      <label>Swing tinggi<input id="hi" inputmode="decimal" value="1.0950"></label>
+      <label>Swing rendah<input id="lo" inputmode="decimal" value="1.0750"></label>
+    </div>
+    <p class="hint">Level koreksi dihitung dari ujung tren (0%) ke awal tren (100%).</p>
+  </div>
+  <p class="msg" id="fibMsg" role="status" hidden></p>
+  <div class="card" id="fibOut"></div>
+  <div class="card" id="fibChart" hidden></div>
+</section>
+
+<section id="p3" hidden>
+  <div class="card">
+    <div class="row">
+      <label>Tinggi periode lalu<input id="ph" inputmode="decimal" value="1.0950"></label>
+      <label>Rendah periode lalu<input id="pl" inputmode="decimal" value="1.0750"></label>
+    </div>
+    <label>Penutupan periode lalu<input id="pc" inputmode="decimal" value="1.0870"></label>
+    <p class="hint">Pakai tinggi, rendah, dan penutupan candle harian kemarin untuk level hari ini.</p>
+  </div>
+  <p class="msg" id="pivMsg" role="status" hidden></p>
+  <div class="card" id="pivOut"></div>
+  <div class="card" id="pivChart" hidden></div>
+</section>
+
+<section id="p4" hidden>
+  <div class="card">
+    <h2 style="margin-top:0">Daftar periksa sebelum masuk</h2>
+    <label class="chk"><input type="checkbox">Tentukan arah tren di timeframe yang lebih besar</label>
+    <label class="chk"><input type="checkbox">Tandai swing tinggi dan rendah, lalu hitung level Fibonacci</label>
+    <label class="chk"><input type="checkbox">Cari level koreksi 38,2%, 50%, atau 61,8% yang bertemu support, resistance, atau pivot</label>
+    <label class="chk"><input type="checkbox">Tunggu konfirmasi di zona itu, misalnya candle penolakan, sebelum masuk</label>
+    <label class="chk"><input type="checkbox">Taruh stop loss di balik swing atau level yang membatalkan ide trade</label>
+    <label class="chk"><input type="checkbox">Hitung lot dari risiko, lalu cek risiko banding hasil sesuai rencana</label>
+    <label class="chk"><input type="checkbox">Catat alasan masuk, dan jangan geser stop loss menjauh</label>
+    <p class="hint" id="chkMsg" style="margin-top:10px"></p>
+  </div>
+  <div class="card">
+    <h2 style="margin-top:0">Batas disiplin</h2>
+    <div class="row">
+      <label>Risiko per trade (%)<input id="pr" inputmode="decimal" value="1"></label>
+      <label>Batas rugi harian (%)<input id="pdl" inputmode="decimal" value="3"></label>
+    </div>
+    <div class="row">
+      <label>Target hasil banding risiko (1 : x)<input id="prr" inputmode="decimal" value="2"></label>
+      <label>Perkiraan win rate (%)<input id="pwr" inputmode="decimal" value="45"></label>
+    </div>
+    <p class="hint" style="margin-bottom:8px">Angka di kolom adalah contoh, ganti sesuai aturan Anda. Saldo diambil dari tab Ukuran lot.</p>
+    <div id="planOut"></div>
+    <div id="planChart"></div>
+  </div>
+  <div class="card">
+    <h2 style="margin-top:0">Rumus yang dipakai</h2>
+    <details><summary>Ukuran lot dan risiko</summary>
+      <p class="frm">Lot = (Saldo × Risiko%) ÷ (Jarak SL × Kontrak per lot)</p>
+      <p class="hint" style="margin-top:6px">Untuk USDJPY, USDCHF, dan USDCAD, hasilnya dibagi lagi dengan harga masuk.</p>
+      <p class="frm">R:R = Jarak TP ÷ Jarak SL</p>
+      <p class="frm">Win rate impas = 1 ÷ (1 + R:R)</p>
+      <p class="frm">Ekspektasi (R) = Win rate × R:R − (1 − Win rate)</p>
+    </details>
+    <details><summary>Fibonacci</summary>
+      <p class="hint" style="margin-top:6px">Koreksi, tren naik</p>
+      <p class="frm">Harga = Tinggi − (Tinggi − Rendah) × rasio</p>
+      <p class="hint" style="margin-top:6px">Koreksi, tren turun</p>
+      <p class="frm">Harga = Rendah + (Tinggi − Rendah) × rasio</p>
+      <p class="hint" style="margin-top:6px">Target lanjutan, tren naik</p>
+      <p class="frm">Harga = Rendah + (Tinggi − Rendah) × rasio</p>
+      <p class="hint" style="margin-top:6px">Target lanjutan, tren turun</p>
+      <p class="frm">Harga = Tinggi − (Tinggi − Rendah) × rasio</p>
+    </details>
+    <details><summary>Pivot klasik</summary>
+      <p class="frm">P = (H + L + C) ÷ 3</p>
+      <p class="frm">R1 = 2P − L &nbsp; S1 = 2P − H</p>
+      <p class="frm">R2 = P + (H − L) &nbsp; S2 = P − (H − L)</p>
+      <p class="frm">R3 = H + 2(P − L) &nbsp; S3 = L − 2(H − P)</p>
+    </details>
+  </div>
+</section>
+
+<section id="p5" hidden>
+  <div class="card">
+    <h2 style="margin-top:0">Dasar forex</h2>
+    <p class="txt" style="margin-top:0">Ketuk judul untuk membuka penjelasan. Isinya edukasi, bukan saran trading.</p>
+    <details><summary>Apa itu forex</summary><p class="txt">Forex (foreign exchange) adalah pasar jual beli mata uang. Harga dinyatakan dalam pasangan: EURUSD 1,0850 artinya satu euro bernilai 1,0850 dolar AS. Pasar berjalan lima hari seminggu hampir 24 jam lewat jaringan bank dan broker, tanpa satu bursa pusat.</p></details>
+    <details><summary>Pasangan mata uang</summary><p class="txt">Mata uang pertama disebut dasar (base), yang kedua kuotasi (quote). Membeli EURUSD berarti membeli euro dengan dolar, dan untung jika harga naik. Menjual berarti sebaliknya. Pasangan mayor semuanya memuat dolar AS, seperti EURUSD, GBPUSD, USDJPY, USDCHF, USDCAD, AUDUSD, dan NZDUSD. Pasangan tanpa dolar disebut silang atau minor, dan yang memuat mata uang negara berkembang disebut eksotik.</p></details>
+    <details><summary>Bid, ask, dan spread</summary><p class="txt">Bid adalah harga tempat Anda menjual, ask adalah harga tempat Anda membeli. Selisihnya disebut spread dan menjadi biaya setiap trade. Posisi beli dibuka di ask dan ditutup di bid, jadi harga harus melewati spread dulu sebelum Anda untung.</p></details>
+    <details><summary>Pip dan lot</summary><p class="txt">Pip adalah satuan pergerakan harga: 0,0001 untuk kebanyakan pasangan dan 0,01 untuk pasangan yang memuat yen. Satu lot standar berisi 100.000 unit mata uang dasar, jadi 0,1 lot berisi 10.000 unit dan 0,01 lot berisi 1.000 unit. Pada EURUSD, 1 pip untuk 1 lot bernilai sekitar US$10.</p><p class="txt">Contoh: saldo US$1.000 dan risiko 1% berarti US$10. Dengan stop loss 30 pip, lot = 10 ÷ (30 × 10) = sekitar 0,03 lot.</p></details>
+    <details><summary>Leverage dan margin</summary><p class="txt">Leverage memungkinkan Anda membuka posisi lebih besar dari modal. Margin adalah modal yang dikunci broker untuk posisi itu, yaitu nilai posisi dibagi leverage. Leverage tidak mengubah untung rugi per pip, yang menentukan hanya ukuran lot dan jarak stop loss. Jika ekuitas turun terlalu jauh, broker memberi margin call lalu menutup posisi secara paksa (stop out).</p></details>
+    <details><summary>Jenis order</summary><p class="txt">Order pasar langsung dieksekusi di harga saat ini. Order tertunda menunggu harga tertentu: buy limit dan sell limit untuk masuk di harga yang lebih baik, buy stop dan sell stop untuk masuk saat harga menembus level. Stop loss menutup posisi saat rugi mencapai batas, take profit menutupnya saat target tercapai.</p></details>
+    <details><summary>Jam pasar, swap, dan berita</summary><p class="txt">Sesi utama adalah Sydney, Tokyo, London, dan New York. Pergerakan biasanya paling ramai saat sesi London dan New York tumpang tindih. Posisi yang dibawa melewati pergantian hari terkena swap, yaitu biaya atau pendapatan dari selisih suku bunga kedua mata uang. Rilis berita seperti keputusan suku bunga, inflasi, dan data tenaga kerja AS sering menggerakkan harga dengan tajam.</p></details>
+    <details><summary>Analisis teknikal dan fundamental</summary><p class="txt">Analisis teknikal membaca grafik harga dengan alat seperti support, resistance, pivot, dan Fibonacci, yang ada di tab lain aplikasi ini. Analisis fundamental menilai kondisi ekonomi, suku bunga, dan berita. Banyak trader menggabungkan keduanya.</p></details>
+    <details><summary>Akun cent</summary><p class="txt">Beberapa broker menyediakan akun cent, dengan saldo dalam sen (USC) dan 100 USC sama dengan 1 USD. Simbol di akun seperti itu kadang berakhiran huruf m, misalnya BTCUSDm. Saat memakai kalkulator ini, ubah saldo ke USD dulu dan cek ukuran kontrak di spesifikasi simbol.</p></details>
+    <details><summary>Manajemen risiko</summary><p class="txt">Batasi risiko per trade ke persentase kecil dari saldo, dan selalu pasang stop loss. Cek risiko banding hasil sebelum masuk. Hindari membuka banyak posisi yang saling berkorelasi: EURUSD dan GBPUSD sering bergerak searah, sehingga risikonya menumpuk. Catat setiap trade agar bisa dievaluasi.</p></details>
+    <details><summary>Risiko dan peringatan</summary><p class="txt">Trading forex dengan leverage berisiko tinggi dan Anda bisa kehilangan seluruh modal. Coba dulu di akun demo, dan pastikan broker memiliki izin dari regulator di negara Anda lewat situs resmi regulator. Waspadai janji untung pasti.</p></details>
+  </div>
+</section>
+
+<section id="p6" hidden>
+  <div class="card">
+    <h2 style="margin-top:0">Grafik harga</h2>
+    <p class="txt" style="margin-top:0">Grafik mengikuti instrumen yang dipilih di tab Ukuran lot. Simbol juga bisa diganti langsung di dalam grafik. Butuh koneksi internet.</p>
+    <div class="tvbox" id="tvbox"></div>
+    <p class="hint" style="margin-top:8px"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Grafik pasar</a> oleh TradingView. Data bisa tertunda dan hanya untuk referensi.</p>
+  </div>
+</section>
+
+<p class="foot">Alat hitung saja, bukan saran trading. Akun diasumsikan dalam USD.</p>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var PRE={
+ EURUSD:{c:100000,pip:.0001,jpy:0,e:'1.0850',s:'1.0820',t:'1.0910'},
+ GBPUSD:{c:100000,pip:.0001,jpy:0,e:'1.2700',s:'1.2660',t:'1.2780'},
+ AUDUSD:{c:100000,pip:.0001,jpy:0,e:'0.6600',s:'0.6570',t:'0.6660'},
+ NZDUSD:{c:100000,pip:.0001,jpy:0,e:'0.6000',s:'0.5970',t:'0.6060'},
+ USDJPY:{c:100000,pip:.01,jpy:1,e:'150.00',s:'149.50',t:'151.00'},
+ USDCHF:{c:100000,pip:.0001,jpy:1,e:'0.8800',s:'0.8770',t:'0.8860'},
+ USDCAD:{c:100000,pip:.0001,jpy:1,e:'1.3800',s:'1.3760',t:'1.3880'},
+ XAUUSD:{c:100,pip:0,jpy:0,e:'2650.00',s:'2640.00',t:'2670.00'},
+ BTCUSDM:{c:0.01,pip:0,jpy:0,e:'100000.00',s:'99000.00',t:'102000.00'},
+ LAIN:{c:100000,pip:0,jpy:0,e:'1.0000',s:'0.9950',t:'1.0100'}
+};
+var dir='buy',tren='up';
+function num(v){var x=parseFloat(String(v).replace(/\s/g,'').replace(',','.'));return isFinite(x)?x:NaN}
+function fmt(x,d){return x.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function dec(s){return Math.min(6,(String(s).split(/[.,]/)[1]||'').length)}
+function money(x){return 'US$ '+fmt(x,2)}
+function row(a,b){return '<div class="res"><span>'+a+'</span><b>'+b+'</b></div>'}
+function save(){try{localStorage.setItem('kt',JSON.stringify({b:$('bal').value,r:$('rk').value,i:$('inst').value}))}catch(e){}}
+function load(){try{var o=JSON.parse(localStorage.getItem('kt')||'null');if(o){$('bal').value=o.b||'1000';$('rk').value=o.r||'1';if(PRE[o.i])$('inst').value=o.i}}catch(e){}}
+function preset(){var p=PRE[$('inst').value];$('ent').value=p.e;$('sl').value=dir==='buy'?p.s:p.t;$('tp').value=dir==='buy'?p.t:p.s;$('ctr').value=String(p.c).replace('.',',')}
+function seg(el,cb){el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(el.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});cb(b.getAttribute('data-v'))})}
+
+function ladder(sl,en,tp,d){
+ var v=[sl,en];if(!isNaN(tp))v.push(tp);
+ var lo=Math.min.apply(null,v),hi=Math.max.apply(null,v),pad=(hi-lo)*.1||1;lo-=pad;hi+=pad;
+ var W=320,X=function(a){return 10+(a-lo)/(hi-lo)*(W-20)};
+ var cl=function(x){return Math.max(34,Math.min(W-34,x))};
+ var s='';
+ s+='<rect x="'+Math.min(X(sl),X(en))+'" y="30" width="'+Math.abs(X(en)-X(sl))+'" height="38" style="fill:var(--lossbg)"/>';
+ if(!isNaN(tp))s+='<rect x="'+Math.min(X(tp),X(en))+'" y="30" width="'+Math.abs(X(tp)-X(en))+'" height="38" style="fill:var(--winbg)"/>';
+ var L=function(x,c,t1,t2,top){var y=top?12:82;return '<line x1="'+x+'" x2="'+x+'" y1="26" y2="72" style="stroke:var(--'+c+');stroke-width:2.5"/><text x="'+cl(x)+'" y="'+y+'" text-anchor="middle" style="fill:var(--'+c+');font-size:11px;font-weight:700">'+t1+'</text><text x="'+cl(x)+'" y="'+(y+(top?-0:13))+'" text-anchor="middle" style="fill:var(--mute);font-size:10px" dy="'+(top?0:0)+'"></text>'};
+ s+=L(X(sl),'loss','SL '+fmt(sl,d),'',1);
+ if(!isNaN(tp))s+=L(X(tp),'win','TP '+fmt(tp,d),'',1);
+ s+=L(X(en),'ink','Masuk '+fmt(en,d),'',0);
+ $('lad').innerHTML=s;
+}
+
+function calcLot(){
+ var p=PRE[$('inst').value],bal=num($('bal').value),rk=num($('rk').value),en=num($('ent').value),sl=num($('sl').value),tp=num($('tp').value),c=num($('ctr').value),lin=num($('lotin').value);
+ var m=$('lotMsg'),out=$('lotOut'),err='';
+ m.className='msg';
+ if([bal,rk,en,sl,c].some(isNaN)||bal<=0||rk<=0||c<=0)err='Isi saldo, risiko, harga masuk, stop loss, dan kontrak dengan angka lebih dari nol.';
+ else if(dir==='buy'&&sl>=en)err='Untuk posisi beli, stop loss harus di bawah harga masuk.';
+ else if(dir==='sell'&&sl<=en)err='Untuk posisi jual, stop loss harus di atas harga masuk.';
+ if(err){m.textContent=err;m.hidden=false;out.hidden=true;return}
+ var d=Math.max(dec($('ent').value),dec($('sl').value),2);
+ var conv=p.jpy?en:1,dist=Math.abs(en-sl),per=dist*c/conv,riskUsd=bal*rk/100;
+ var raw=riskUsd/per,rec=Math.floor(raw*100+1e-9)/100,note='',useIn=!isNaN(lin)&&lin>0,lot=useIn?lin:rec;
+ if(!useIn&&lot<0.01){lot=0.01;note='Lot hitungan murni di bawah 0,01. Memakai lot minimum menaikkan risiko menjadi '+fmt(per*0.01/bal*100,2)+'% dari saldo.'}
+ var actual=lot*per,rows='';if(useIn&&actual>riskUsd*1.001)note='Risiko lot ini '+fmt(actual/bal*100,2)+'% dari saldo, melebihi batas '+fmt(rk,2)+'% yang Anda isi.';
+ rows+=row('Lot sesuai risiko '+fmt(rk,2)+'%',fmt(rec,2)+' lot (murni '+fmt(raw,4)+')');
+ rows+=row('Risiko lot ini',money(actual)+' ('+fmt(actual/bal*100,2)+'%)');
+ rows+=row('Jarak stop loss',fmt(dist,d)+(p.pip?' ('+fmt(dist/p.pip,1)+' pip)':''));
+ var tpOk=!isNaN(tp)&&((dir==='buy'&&tp>en)||(dir==='sell'&&tp<en));
+ if(tpOk){var td=Math.abs(tp-en),prof=lot*td*c/conv;rows+=row('Potensi profit',money(prof));rows+=row('Risiko banding hasil','1 : '+fmt(td/dist,2))}
+ else if(!isNaN(tp)){note=(note?note+' ':'')+'Take profit tidak berada di sisi yang benar dari harga masuk, jadi tidak dihitung.'}
+ $('lot').innerHTML=fmt(lot,2)+'<small>lot</small>';
+ $('lotRows').innerHTML=rows;
+ ladder(sl,en,tpOk?tp:NaN,d);
+ out.hidden=false;
+ if(note){m.textContent=note;m.className='msg warn';m.hidden=false}else m.hidden=true;
+ save();
+}
+
+function calcFib(){
+ var hs=$('hi').value,ls=$('lo').value,hi=num(hs),lo=num(ls),m=$('fibMsg'),o=$('fibOut');
+ if(isNaN(hi)||isNaN(lo)||hi<=lo){m.textContent='Isi swing tinggi dan swing rendah, dengan tinggi lebih besar dari rendah.';m.hidden=false;o.hidden=true;return}
+ m.hidden=true;o.hidden=false;
+ var r=hi-lo,d=Math.max(dec(hs),dec(ls),2),up=tren==='up';
+ var R=[0,.236,.382,.5,.618,.786,1],E=[1.272,1.618],h='<h2 style="margin-top:0">Level koreksi</h2>';
+ R.forEach(function(x){var pr=up?hi-r*x:lo+r*x,key=x===.382||x===.5||x===.618;h+='<div class="fr'+(key?' key':'')+'"><span>'+fmt(x*100,1)+'%</span><span>'+fmt(pr,d)+'</span></div>'});
+ h+='<h2>Target lanjutan</h2>';
+ E.forEach(function(x){var pr=up?lo+r*x:hi-r*x;h+='<div class="fr"><span>'+fmt(x*100,1)+'%</span><span>'+fmt(pr,d)+'</span></div>'});
+ h+='<p class="hint" style="margin-top:12px">Garis kuning adalah level yang paling sering dipantau. Rentang swing: '+fmt(r,d)+'.</p>';
+ o.innerHTML=h;
+}
+
+function calcPivot(){
+ var hs=$('ph').value,ls=$('pl').value,cs=$('pc').value,h=num(hs),l=num(ls),c=num(cs),m=$('pivMsg'),o=$('pivOut');
+ if([h,l,c].some(isNaN)||h<=l||c>h||c<l){m.textContent='Isi tinggi, rendah, dan penutupan. Tinggi harus lebih besar dari rendah, dan penutupan berada di antara keduanya.';m.hidden=false;o.hidden=true;return}
+ m.hidden=true;o.hidden=false;
+ var d=Math.max(dec(hs),dec(ls),dec(cs),2),p=(h+l+c)/3,rg=h-l;
+ var L=[['Resistance 3',h+2*(p-l),'r'],['Resistance 2',p+rg,'r'],['Resistance 1',2*p-l,'r'],['Pivot',p,'key'],['Support 1',2*p-h,'s'],['Support 2',p-rg,'s'],['Support 3',l-2*(h-p),'s']];
+ var s='';
+ L.forEach(function(x){s+='<div class="fr '+x[2]+'"><span>'+x[0]+'</span><span>'+fmt(x[1],d)+'</span></div>'});
+ s+='<p class="hint" style="margin-top:12px">Resistance berada di atas pivot, support di bawahnya. Rumus pivot klasik dari data periode sebelumnya.</p>';
+ o.innerHTML=s;
+}
+
+function calcPlan(){
+ var bal=num($('bal').value),pr=num($('pr').value),dl=num($('pdl').value),rr=num($('prr').value),wr=num($('pwr').value),o=$('planOut'),s='';
+ if(!(bal>0)||!(pr>0)||!(dl>0)){o.innerHTML='<p class="msg">Isi saldo di tab Ukuran lot, serta risiko per trade dan batas rugi harian di sini.</p>';return}
+ var lt=bal*pr/100,ld=bal*dl/100,n=Math.floor(dl/pr+1e-9);
+ s+=row('Maks rugi per trade',money(lt));
+ s+=row('Batas rugi harian',money(ld));
+ s+=row('Berhenti setelah rugi beruntun',n+' kali');
+ if(rr>0){
+  s+=row('Target hasil per trade',money(lt*rr));
+  s+=row('Win rate impas',fmt(100/(1+rr),1)+'%');
+  if(wr>=0&&wr<=100){var ex=wr/100*rr-(1-wr/100);s+=row('Ekspektasi per trade',(ex<0?'−':'+')+fmt(Math.abs(ex),2)+' R')}
+ }
+ o.innerHTML=s;
+}
+function chkAll(){return document.querySelectorAll('.chk input')}
+function chkMsg(){var n=0,cs=chkAll();[].forEach.call(cs,function(c){if(c.checked)n++});$('chkMsg').textContent=n+' dari '+cs.length+' langkah selesai.'}
+function loadChk(){var a=[];try{a=JSON.parse(localStorage.getItem('ktc')||'[]')}catch(e){}[].forEach.call(chkAll(),function(c,i){c.checked=!!a[i]});chkMsg()}
+
+function yy(mx,mn,T,H,B){return function(p){return +(T+(mx-p)/(mx-mn)*(H-T-B)).toFixed(1)}}
+function sv(el,title,w,h,body,note){el.innerHTML='<h2 style="margin-top:0">'+title+'</h2><svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+title+'">'+body+'</svg><p class="hint">'+note+'</p>'}
+
+function fibChart(){
+ var el=$('fibChart'),hs=$('hi').value,ls=$('lo').value,hi=num(hs),lo=num(ls);
+ if(isNaN(hi)||isNaN(lo)||hi<=lo){el.hidden=true;return}
+ el.hidden=false;
+ var r=hi-lo,d=Math.max(dec(hs),dec(ls),2),up=tren==='up',it=[];
+ [0,.236,.382,.5,.618,.786,1].forEach(function(x){it.push([x,up?hi-r*x:lo+r*x,x===.382||x===.5||x===.618?'amber':'mute'])});
+ [1.272,1.618].forEach(function(x){it.push([x,up?lo+r*x:hi-r*x,'win'])});
+ var ps=it.map(function(i){return i[1]}).concat([hi,lo]),mx=Math.max.apply(null,ps),mn=Math.min.apply(null,ps),Y=yy(mx,mn,12,220,6),s='';
+ var a0=up?lo:hi,a1=up?hi:lo;
+ s+='<polyline points="24,'+Y(a0)+' 104,'+Y(a1)+'" style="fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round"/><circle cx="24" cy="'+Y(a0)+'" r="4" style="fill:var(--ink)"/><circle cx="104" cy="'+Y(a1)+'" r="4" style="fill:var(--ink)"/>';
+ it.forEach(function(i){var y=Y(i[1]),c=i[2]==='amber'?'var(--amber)':i[2]==='win'?'var(--win)':'var(--mute)';
+  s+='<line x1="112" x2="312" y1="'+y+'" y2="'+y+'" style="stroke:'+c+';stroke-width:'+(i[2]==='amber'?2:1)+';stroke-dasharray:'+(i[2]==='mute'?'3 3':'none')+'"/><text x="114" y="'+(y-3)+'" style="fill:'+c+';font-size:10px;font-weight:700">'+fmt(i[0]*100,1).replace(/,0$/,'')+'%</text><text x="312" y="'+(y-3)+'" text-anchor="end" style="fill:var(--ink);font-size:10px">'+fmt(i[1],d)+'</text>'});
+ sv(el,'Grafik level',320,226,s,'Garis hitam adalah swing, kuning level utama, hijau target lanjutan.');
+}
+
+function pivChart(){
+ var el=$('pivChart'),hs=$('ph').value,ls=$('pl').value,cs=$('pc').value,h=num(hs),l=num(ls),c=num(cs);
+ if([h,l,c].some(isNaN)||h<=l||c>h||c<l){el.hidden=true;return}
+ el.hidden=false;
+ var d=Math.max(dec(hs),dec(ls),dec(cs),2),p=(h+l+c)/3,g=h-l;
+ var Lv=[['R3',h+2*(p-l),'loss'],['R2',p+g,'loss'],['R1',2*p-l,'loss'],['P',p,'amber'],['S1',2*p-h,'win'],['S2',p-g,'win'],['S3',l-2*(h-p),'win']];
+ var ps=Lv.map(function(x){return x[1]}).concat([h,l,c]),mx=Math.max.apply(null,ps),mn=Math.min.apply(null,ps),Y=yy(mx,mn,12,230,6),s='';
+ s+='<rect x="22" y="'+Y(h)+'" width="14" height="'+(Y(l)-Y(h))+'" rx="3" style="fill:var(--line)"/><line x1="14" x2="44" y1="'+Y(c)+'" y2="'+Y(c)+'" style="stroke:var(--ink);stroke-width:3"/>';
+ Lv.forEach(function(x){var y=Y(x[1]),col='var(--'+x[2]+')';s+='<line x1="60" x2="312" y1="'+y+'" y2="'+y+'" style="stroke:'+col+';stroke-width:'+(x[0]==='P'?2:1.5)+'"/><text x="62" y="'+(y-3)+'" style="fill:'+col+';font-size:10px;font-weight:700">'+x[0]+'</text><text x="312" y="'+(y-3)+'" text-anchor="end" style="fill:var(--ink);font-size:10px">'+fmt(x[1],d)+'</text>'});
+ sv(el,'Grafik pivot',320,236,s,'Batang abu-abu adalah rentang tinggi sampai rendah, garis hitam tebal adalah penutupan.');
+}
+
+function planChart(){
+ var el=$('planChart'),bal=num($('bal').value),pr=num($('pr').value),dl=num($('pdl').value),rr=num($('prr').value),wr=num($('pwr').value);
+ if(!(bal>0)||!(pr>0)||pr>=100||!(dl>0)||dl>=100){el.innerHTML='';return}
+ var N=20,W=320,H=176,X0=8,X1=312,a=[],b=[],ex=(rr>0&&wr>=0&&wr<=100)?wr/100*rr-(1-wr/100):NaN,lim=bal*(1-dl/100);
+ for(var i=0;i<=N;i++){b.push(bal*Math.pow(1-pr/100,i));if(!isNaN(ex))a.push(bal*Math.pow(1+ex*pr/100,i))}
+ var ps=b.concat(a,[lim,bal]),mx=Math.max.apply(null,ps),mn=Math.min.apply(null,ps),pad=(mx-mn)*.08||1,Y=yy(mx+pad,mn-pad,6,H,22);
+ var X=function(i){return +(X0+i/N*(X1-X0)).toFixed(1)};
+ var path=function(v){return v.map(function(q,i){return (i?'L':'M')+X(i)+' '+Y(q)}).join('')};
+ var s='<line x1="'+X0+'" x2="'+X1+'" y1="'+Y(bal)+'" y2="'+Y(bal)+'" style="stroke:var(--line);stroke-width:1.5"/>';
+ s+='<line x1="'+X0+'" x2="'+X1+'" y1="'+Y(lim)+'" y2="'+Y(lim)+'" style="stroke:var(--amber);stroke-width:1.5;stroke-dasharray:4 3"/>';
+ s+='<path d="'+path(b)+'" style="fill:none;stroke:var(--loss);stroke-width:2.5"/>';
+ if(a.length)s+='<path d="'+path(a)+'" style="fill:none;stroke:var(--win);stroke-width:2.5"/>';
+ s+='<text x="'+X0+'" y="'+(H-6)+'" style="fill:var(--mute);font-size:10px">0</text><text x="'+X1+'" y="'+(H-6)+'" text-anchor="end" style="fill:var(--mute);font-size:10px">'+N+' trade</text>';
+ var note='<span style="color:var(--win)">●</span> ekspektasi rata-rata &nbsp; <span style="color:var(--loss)">●</span> rugi beruntun &nbsp; <span style="color:var(--amber)">●</span> batas rugi harian.';
+ note+=' Setelah '+N+' trade: '+(a.length?'ekspektasi '+money(a[N])+', ':'')+'jika rugi terus '+money(b[N])+'. Gambaran rata-rata, bukan ramalan.';
+ sv(el,'Kurva saldo ('+N+' trade)',W,H,s,note);
+}
+
+var built='';
+function loadChart(){
+ var M={EURUSD:'FX:EURUSD',GBPUSD:'FX:GBPUSD',USDJPY:'FX:USDJPY',USDCHF:'FX:USDCHF',USDCAD:'FX:USDCAD',AUDUSD:'FX:AUDUSD',NZDUSD:'FX:NZDUSD',XAUUSD:'OANDA:XAUUSD',BTCUSDM:'BITSTAMP:BTCUSD',LAIN:'FX:EURUSD'};
+ var sym=M[$('inst').value]||'FX:EURUSD',dark=!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches),key=sym+(dark?'d':'l'),box=$('tvbox');
+ if(built===key)return;
+ if(!navigator.onLine){box.innerHTML='<p class="txt" style="padding:16px">Tidak ada koneksi internet. Grafik harga butuh internet.</p>';built='';return}
+ built=key;box.innerHTML='';
+ var w=document.createElement('div');w.className='tradingview-widget-container';w.style.cssText='height:100%;width:100%';
+ var inner=document.createElement('div');inner.className='tradingview-widget-container__widget';inner.style.cssText='height:100%;width:100%';
+ w.appendChild(inner);
+ var s=document.createElement('script');s.type='text/javascript';s.async=true;
+ s.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
+ s.innerHTML=JSON.stringify({autosize:true,symbol:sym,interval:'60',timezone:'Asia/Jakarta',theme:dark?'dark':'light',style:'1',locale:'id',allow_symbol_change:true,support_host:'https://www.tradingview.com'});
+ w.appendChild(s);box.appendChild(w);
+}
+
+function tab(n){
+ $('p1').hidden=n!==1;$('p2').hidden=n!==2;$('p3').hidden=n!==3;$('p4').hidden=n!==4;$('p5').hidden=n!==5;$('p6').hidden=n!==6;
+ $('t1').setAttribute('aria-selected',n===1);$('t2').setAttribute('aria-selected',n===2);$('t3').setAttribute('aria-selected',n===3);$('t4').setAttribute('aria-selected',n===4);$('t5').setAttribute('aria-selected',n===5);$('t6').setAttribute('aria-selected',n===6);
+}
+$('t1').onclick=function(){tab(1)};$('t2').onclick=function(){tab(2)};$('t3').onclick=function(){tab(3)};$('t4').onclick=function(){tab(4)};$('t5').onclick=function(){tab(5)};$('t6').onclick=function(){tab(6);loadChart()};
+seg($('dir'),function(v){dir=v;var p=PRE[$('inst').value];$('sl').value=v==='buy'?p.s:p.t;$('tp').value=v==='buy'?p.t:p.s;calcLot()});
+seg($('tren'),function(v){tren=v;calcFib();fibChart()});
+$('inst').addEventListener('change',function(){preset();calcLot();if(!$('p6').hidden)loadChart()});
+['bal','rk','ent','sl','tp','ctr','lotin'].forEach(function(i){$(i).addEventListener('input',calcLot)});
+['hi','lo'].forEach(function(i){$(i).addEventListener('input',calcFib);$(i).addEventListener('input',fibChart)});
+['ph','pl','pc'].forEach(function(i){$(i).addEventListener('input',calcPivot);$(i).addEventListener('input',pivChart)});
+['pr','pdl','prr','pwr','bal'].forEach(function(i){$(i).addEventListener('input',calcPlan);$(i).addEventListener('input',planChart)});
+[].forEach.call(chkAll(),function(c){c.addEventListener('change',function(){var a=[].map.call(chkAll(),function(x){return x.checked});try{localStorage.setItem('ktc',JSON.stringify(a))}catch(e){}chkMsg()})});
+load();preset();calcLot();calcFib();calcPivot();calcPlan();loadChk();fibChart();pivChart();planChart();
+})();
+</script>
+</body>
+</html>
